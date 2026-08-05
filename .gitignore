@@ -1,0 +1,135 @@
+
+# ============================================================
+# Flutter / Dart
+# ============================================================
+
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages.generated
+
+# Generated files
+**/generated_plugin_registrant.dart
+
+# Dart documentation
+**/doc/api/
+
+# Logs / temporary files
+*.log
+*.tmp
+*.swp
+*.class
+*.pyc
+
+# ============================================================
+# Android
+# ============================================================
+
+.gradle/
+**/android/local.properties
+**/android/key.properties
+
+# Generated Android files
+**/android/**/GeneratedPluginRegistrant.java
+
+# Android build files
+**/android/app/build/
+**/android/build/
+
+# APK / App Bundle
+*.apk
+*.aab
+
+# Signing files
+*.jks
+*.keystore
+
+# ============================================================
+# iOS / Xcode
+# ============================================================
+
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Xcode user-specific files
+**/ios/**/xcuserdata/
+**/ios/**/DerivedData/
+
+# iOS build
+**/ios/build/
+
+# ============================================================
+# macOS
+# ============================================================
+
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/**/xcuserdata/
+
+# ============================================================
+# Windows
+# ============================================================
+
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+**/windows/flutter/generated_plugins.cmake
+
+# ============================================================
+# Linux
+# ============================================================
+
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/generated_plugins.cmake
+
+# ============================================================
+# IDE
+# ============================================================
+
+.idea/
+*.iml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# ============================================================
+# OS
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# Firebase / Google configuration
+google-services.json
+GoogleService-Info.plist
+
+# ============================================================
+# Flutter generated images / files
+# ============================================================
+
+flutter_*.png
+linked_*.ds
+unlinked.ds
+unlinked_spec.ds
